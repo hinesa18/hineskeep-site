@@ -13,13 +13,13 @@ css: >-
 
 <article class="doc" aria-labelledby="pp">
 <h1 id="pp">Tide Trail privacy policy</h1>
-<p><strong>Last updated: December 12, 2026.</strong> This policy covers Tide Trail for iPhone as released on the App Store on December 12, 2026, and the TestFlight builds before it, made by Hines Keep (Austin Hines, an independent developer in Michigan, USA). It also covers this website. This update adds what the launch version brings beyond the TestFlight builds: Apple Ads install measurement and your progress in events. The versions of November 7, 8 and 9, 2026 described the test builds, the first App Store build and the TestFlight builds of the launch version (crash reporting, child mode, the leaderboard, sharing a Daily Tide result and the new save data came in on November 9).</p>
+<p><strong>Last updated: December 12, 2026.</strong> This policy covers Tide Trail for iPhone as released on the App Store on December 12, 2026, and the TestFlight builds before it, made by Hines Keep (Austin Hines, an independent developer in Michigan, USA). It also covers this website. This update adds what the launch version brings beyond the TestFlight builds: more ad networks bidding for each ad, two more reward videos, Apple Ads install measurement and your progress in events. The versions of November 7, 8 and 9, 2026 described the test builds, the first App Store build and the TestFlight builds of the launch version (crash reporting, child mode, the leaderboard, sharing a Daily Tide result and the new save data came in on November 9).</p>
 
 <h2>The short version</h2>
 <ul>
   <li>Tide Trail has no account and never asks for your name, email address or anything else about you.</li>
   <li>Your progress is saved in one file on your iPhone. It never leaves your phone, except in your own iPhone backups.</li>
-  <li>The game shows ads through Unity LevelPlay (ironSource Ads). The ad software collects technical details about your iPhone and, only if you allow tracking, its advertising identifier. Buying Remove Ads or the Starter Pack ends the ads between levels.</li>
+  <li>The game shows ads through Unity LevelPlay, which lets several ad networks bid for each ad space. The ad software collects technical details about your iPhone and, only if you allow tracking, its advertising identifier. Buying Remove Ads or the Starter Pack ends the ads between levels.</li>
   <li>Google's Firebase measures how the game is played (which levels, how long, which buttons), sends the game its tuning numbers and reports crashes. To us the data is totals, not people.</li>
   <li>Meta's app software counts whether one of our Facebook or Instagram ads brought you to the game. It uses your advertising identifier only if you allow tracking.</li>
   <li>Purchases go through Apple's App Store. We never see your card or your Apple ID.</li>
@@ -29,7 +29,7 @@ css: >-
   <li>The game asks once whether it may track you (Apple's standard question). Saying no changes nothing in the game.</li>
   <li>The daily reminder is optional and is scheduled on your iPhone, not sent from a server.</li>
   <li>If a law requires it, or a parent asks, the game switches to child mode: ads that don't use personal data, no tracking question and no Meta measurement (see "Children").</li>
-  <li>Hines Keep doesn't sell your data and can't identify you. The ad service does receive device data to show ads, which some US state laws call "sharing"; you stop that by not allowing tracking.</li>
+  <li>Hines Keep doesn't sell your data and can't identify you. The ad services do receive device data to show ads, which some US state laws call "sharing"; you stop that by not allowing tracking.</li>
 </ul>
 
 <h2>What the game stores on your iPhone</h2>
@@ -48,6 +48,7 @@ css: >-
   <li>whether you own Remove Ads, the Starter Pack and the Collector's Pack;</li>
   <li>whether child mode is on, whether Apple's age check or the settings switch turned it on, and what kind of answer the age check last gave (for example "not required"), never an age;</li>
   <li>your sound, music, vibration and daily reminder settings;</li>
+  <li>where your install came from: Apple Ads or not, with the campaign's number, and how many launches the game has asked Apple;</li>
   <li>the time of your first launch and of the last save, how many times you've opened the game, the level at which the game asked iOS to show the rating prompt, and how many times it offered the reminder.</li>
 </ul>
 <p>None of this identifies you, and the file isn't sent to us or to anyone else. Deleting the app deletes it. If you back up your iPhone to iCloud or a computer, iOS may include the file in that backup, which belongs to you and which we can't access.</p>
@@ -56,10 +57,10 @@ css: >-
 <p>Tide Trail is free because it shows ads. There are two kinds:</p>
 <ul>
   <li><strong>Short ads between levels</strong>, from level 12 on, after some wins and never in the middle of a puzzle. Buying <strong>Remove Ads</strong> or the <strong>Starter Pack</strong> switches them off for good.</li>
-  <li><strong>Reward videos you choose:</strong> triple coins after a win, a free hint, more time when the tide goes out, or saving a Daily Tide streak. They play only when you tap the button, and they stay available after Remove Ads.</li>
+  <li><strong>Reward videos you choose:</strong> triple coins after a win, a free hint, more time when the tide goes out, saving a Daily Tide streak, free coins in the shop (up to three a day) or doubling a gift. They play only when you tap the button, and they stay available after Remove Ads.</li>
 </ul>
-<p>The ads come through <strong>Unity LevelPlay</strong>, the ad service of Unity Technologies (it includes ironSource Ads; the two names mean the same service). For now ironSource Ads is the only ad network connected. If we connect more networks, such as Unity Ads or Google AdMob, we'll name them here first.</p>
-<p>To choose, show and measure ads, LevelPlay's software collects from your iPhone:</p>
+<p>The ads come through <strong>Unity LevelPlay</strong>, the ad service of Unity Technologies (it includes ironSource Ads; the two names mean the same service). Each time an ad can be shown, LevelPlay lets several ad networks bid for it, and the winning network shows its ad. The networks connected are <strong>ironSource Ads</strong>, <strong>Unity Ads</strong>, <strong>Liftoff</strong> (formerly Vungle), <strong>Mintegral</strong> and <strong>InMobi</strong><!-- AdMob: add ", and <strong>Google AdMob</strong>" here, and Google's link below, only if the launch build carries AdMob (it does once the owner's AdMob App ID is in monetization_keys.json) -->. We'll name any other network here before we connect it.</p>
+<p>To choose, show and measure ads, LevelPlay's software and the network that shows an ad collect from your iPhone:</p>
 <ul>
   <li>a device identifier: the advertising identifier (IDFA) <em>only</em> if you allow tracking, and Apple's vendor identifier (IDFV), which is specific to Hines Keep's apps on your phone;</li>
   <li>your IP address, from which it works out your country and region (it also uses it to detect fraud);</li>
@@ -67,7 +68,7 @@ css: >-
   <li>what happened with each ad: loaded, shown, watched to the end, tapped;</li>
   <li>the app's name and version.</li>
 </ul>
-<p>LevelPlay uses this to serve ads, pay us for them, stop fraud and, when you've allowed tracking, show ads chosen for you and measure which ads led to app installs. The app also carries Apple's SKAdNetwork identifiers, Apple's own way of letting ad networks count installs without identifying anyone. Hines Keep sees only totals in LevelPlay's reports (how many ads were shown and what they earned), never a person. Unity's <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy for game players</a> and the <a href="https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/">ironSource mobile privacy policy</a> explain the handling in full and how to opt out of personalized ads.</p>
+<p>LevelPlay and the networks use this to serve ads, pay us for them, stop fraud and, when you've allowed tracking, show ads chosen for you and measure which ads led to app installs. The app also carries Apple's SKAdNetwork identifiers, Apple's own way of letting ad networks count installs without identifying anyone. Hines Keep sees only totals in LevelPlay's reports (how many ads were shown and what they earned), never a person. Each company's privacy policy explains its handling in full and how to opt out of personalized ads: Unity's <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy for game players</a> (Unity LevelPlay and Unity Ads), the <a href="https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/">ironSource mobile privacy policy</a>, <a href="https://liftoff.io/privacy-policy/">Liftoff's</a>, <a href="https://www.mintegral.com/en/privacy/">Mintegral's</a> and <a href="https://www.inmobi.com/privacy-policy">InMobi's</a>.<!-- AdMob: ", and Google's page on <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>" --></p>
 
 <h2>Apple's tracking question</h2>
 <p>The first time you reach the home screen (after level 6), before any ad is loaded, iOS shows Apple's standard question: may Tide Trail track your activity across other companies' apps and websites? Our reason, shown under it, reads: "Your permission helps keep Tide Trail free to play by showing more relevant ads instead of random ones. You can change this anytime in iOS Settings."</p>
@@ -110,12 +111,12 @@ css: >-
 <div class="tbl">
 <table>
   <tr><th>Data</th><th>Who collects it</th><th>Linked to you</th><th>Used for tracking</th></tr>
-  <tr><td>Coarse location (country and region, from your IP address)</td><td>LevelPlay, Firebase</td><td>Yes</td><td>No</td></tr>
-  <tr><td>Device ID (the advertising identifier if you allow tracking, the vendor identifier, Firebase's install identifier)</td><td>LevelPlay, Firebase, Meta</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
+  <tr><td>Coarse location (country and region, from your IP address)</td><td>LevelPlay and its ad networks, Firebase</td><td>Yes</td><td>No</td></tr>
+  <tr><td>Device ID (the advertising identifier if you allow tracking, the vendor identifier, Firebase's install identifier)</td><td>LevelPlay and its ad networks, Firebase, Meta</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
   <tr><td>Purchase history (which products you bought)</td><td>Firebase, from Apple's receipt</td><td>Yes</td><td>No</td></tr>
-  <tr><td>Product interaction (levels played, buttons tapped)</td><td>Firebase, LevelPlay</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
-  <tr><td>Advertising data (ads shown, watched, tapped; whether an Apple Ads ad led to your install)</td><td>LevelPlay, Firebase</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
-  <tr><td>Crash, performance and other diagnostic data</td><td>Firebase Crashlytics, Meta (crash reports from its own software), LevelPlay, Firebase</td><td>No</td><td>No</td></tr>
+  <tr><td>Product interaction (levels played, buttons tapped)</td><td>Firebase, LevelPlay and its ad networks</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
+  <tr><td>Advertising data (ads shown, watched, tapped; whether an Apple Ads ad led to your install)</td><td>LevelPlay and its ad networks, Firebase</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
+  <tr><td>Crash, performance and other diagnostic data</td><td>Firebase Crashlytics, Meta (crash reports from its own software), LevelPlay and its ad networks, Firebase</td><td>No</td><td>No</td></tr>
   <tr><td>Other data (Meta's technical bookkeeping, which Apple files under "other data types")</td><td>Meta</td><td>No</td><td>No</td></tr>
 </table>
 </div>
@@ -135,7 +136,7 @@ css: >-
   <li>Firebase is told not to use the data for advertising; the analytics that keep the game running continue.</li>
 </ul>
 <p>The game saves only whether child mode is on and what kind of answer Apple last gave (for example "not required"), never an age, and that stays on your iPhone.</p>
-<p>If we learn that we've collected personal data from a child under 13, we'll delete it. If you're a parent or guardian and think your child has given us personal data, email <a href="mailto:support@hineskeep.com">support@hineskeep.com</a> and we'll delete what we can find. Most of the data described above is held by Google, Unity and Meta under device identifiers we never see, so we'll also pass your request on to them.</p>
+<p>If we learn that we've collected personal data from a child under 13, we'll delete it. If you're a parent or guardian and think your child has given us personal data, email <a href="mailto:support@hineskeep.com">support@hineskeep.com</a> and we'll delete what we can find. Most of the data described above is held by Google, Unity, Meta and the ad networks under device identifiers we never see, so we'll also pass your request on to them.</p>
 
 <h2>Your choices</h2>
 <ul>
@@ -144,7 +145,7 @@ css: >-
   <li><strong>Reminders:</strong> the switch in the game's settings, or Settings → Notifications → Tide Trail.</li>
   <li><strong>The leaderboard:</strong> don't open it, or sign out of Game Center under Settings → Game Center.</li>
   <li><strong>Sharing:</strong> a result leaves your iPhone only when you tap Share and pick an app.</li>
-  <li><strong>Deleting your data:</strong> deleting the app deletes your save file. The data held by Google, Unity and Meta is tied to device identifiers we never see, so we can't find or delete it for you; their privacy policies (linked above) explain how to ask them directly. If you live somewhere with a privacy law that gives you rights over your data (the EU and the UK, California and other US states, and others), email us and we'll help as far as we can, including passing your request on to Google or Unity.</li>
+  <li><strong>Deleting your data:</strong> deleting the app deletes your save file. The data held by Google, Unity, Meta and the ad networks is tied to device identifiers we never see, so we can't find or delete it for you; their privacy policies (linked above) explain how to ask them directly. If you live somewhere with a privacy law that gives you rights over your data (the EU and the UK, California and other US states, and others), email us and we'll help as far as we can, including passing your request on to Google or Unity.</li>
 </ul>
 
 <h2>When you email us</h2>
