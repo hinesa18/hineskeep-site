@@ -20,6 +20,9 @@
   <meta property="og:image:alt" content="{{ page.image_alt | default: 'Hines Keep: calm, friendly games for your phone' | escape }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbf1e4">
+  {%- if page.nav == "tidetrail" %}
+  <meta name="apple-itunes-app" content="app-id=6832131621">
+  {%- endif %}
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
